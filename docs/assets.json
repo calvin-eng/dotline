@@ -1,0 +1,937 @@
+[
+  {
+    "filename": "logo.jpg",
+    "localPath": "/assets/logo.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/7acda735-e025-4d6c-89d7-63a657ef5b44/logo.jpg",
+    "width": 720,
+    "height": 720,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "logo"
+    ],
+    "projectLabelsInRoute": [],
+    "sourceFilename": "logo.jpg",
+    "originalPath": "assets-originals/logo.jpg",
+    "optimization": {
+      "file": "logo.jpg",
+      "master": "logo.jpg",
+      "width": 720,
+      "height": 720,
+      "originalBytes": 14177,
+      "outputBytes": 14177,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "hero_tower.jpg",
+    "localPath": "/assets/hero_tower.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/6095e073-e7c8-470d-9c38-eac754bcb56d/hero_tower.jpg",
+    "width": 1080,
+    "height": 1080,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "heroTower"
+    ],
+    "projectLabelsInRoute": [],
+    "sourceFilename": "hero_tower.jpg",
+    "originalPath": "assets-originals/hero_tower.jpg",
+    "optimization": {
+      "file": "hero_tower.jpg",
+      "master": "hero_tower.jpg",
+      "width": 1080,
+      "height": 1080,
+      "originalBytes": 120094,
+      "outputBytes": 120094,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_commercial.jpg",
+    "localPath": "/assets/u_commercial.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/0d07fe3e-e82b-4d6c-9c1d-1df05d1aa914/u_commercial.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "aboutBg",
+      "uCommercial"
+    ],
+    "projectLabelsInRoute": [
+      "Commercial High-Rise & Bank Branch"
+    ],
+    "sourceFilename": "u_commercial.jpg",
+    "originalPath": "assets-originals/u_commercial.jpg",
+    "optimization": {
+      "file": "u_commercial.jpg",
+      "master": "u_commercial.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 97728,
+      "outputBytes": 97728,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "calrix_logo.png",
+    "localPath": "/assets/calrix_logo.png",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/56f5c1bd-c56a-4140-addc-11fbedd566d6/calrix_logo.png",
+    "width": 703,
+    "height": 586,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "calrixLogo"
+    ],
+    "projectLabelsInRoute": [],
+    "sourceFilename": "calrix_logo.png",
+    "originalPath": "assets-originals/calrix_logo.png",
+    "optimization": {
+      "file": "calrix_logo.png",
+      "master": "calrix_logo.png",
+      "width": 703,
+      "height": 586,
+      "originalBytes": 120148,
+      "outputBytes": 120148,
+      "sourceFormat": "PNG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "health_safety.webp",
+    "localPath": "/assets/health_safety.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/6658fa41-76fa-4137-9ccf-777ee2c67d4c/health_safety.jpg",
+    "width": 1200,
+    "height": 896,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "healthSafety"
+    ],
+    "projectLabelsInRoute": [],
+    "sourceFilename": "health_safety.jpg",
+    "originalPath": "assets-originals/health_safety.png",
+    "optimization": {
+      "file": "health_safety.webp",
+      "master": "health_safety.png",
+      "width": 1200,
+      "height": 896,
+      "originalBytes": 1800766,
+      "outputBytes": 252008,
+      "sourceFormat": "PNG",
+      "meanPixelDifferenceAt256": 0.894
+    }
+  },
+  {
+    "filename": "dotline_wa_3.webp",
+    "localPath": "/assets/dotline_wa_3.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/e18e746d-fa04-4f94-8c9a-8ec7a74cd7c3/dotline_wa_3.jpg",
+    "width": 835,
+    "height": 817,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa3"
+    ],
+    "projectLabelsInRoute": [
+      "Premium Apartment Complex"
+    ],
+    "sourceFilename": "dotline_wa_3.jpg",
+    "originalPath": "assets-originals/dotline_wa_3.jpg",
+    "optimization": {
+      "file": "dotline_wa_3.webp",
+      "master": "dotline_wa_3.jpg",
+      "width": 835,
+      "height": 817,
+      "originalBytes": 203440,
+      "outputBytes": 165170,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.852
+    }
+  },
+  {
+    "filename": "u_villa_exec.jpg",
+    "localPath": "/assets/u_villa_exec.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/270e6748-8ccb-4bcc-a04e-f24f9cf32822/u_villa_exec.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uVillaExec"
+    ],
+    "projectLabelsInRoute": [
+      "Executive Two-Storey Villa"
+    ],
+    "sourceFilename": "u_villa_exec.jpg",
+    "originalPath": "assets-originals/u_villa_exec.jpg",
+    "optimization": {
+      "file": "u_villa_exec.jpg",
+      "master": "u_villa_exec.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 96799,
+      "outputBytes": 96799,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "project_4.jpg",
+    "localPath": "/assets/project_4.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/612d37df-17ce-4428-87f8-8feb5d4f1d24/project_4.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pProj4"
+    ],
+    "projectLabelsInRoute": [
+      "7-Storey Residential Apartment Tower"
+    ],
+    "sourceFilename": "project_4.jpg",
+    "originalPath": "assets-originals/project_4.jpg",
+    "optimization": {
+      "file": "project_4.jpg",
+      "master": "project_4.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 115498,
+      "outputBytes": 115498,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_wa_5.webp",
+    "localPath": "/assets/dotline_wa_5.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/fdef1f22-9fb6-4138-8c40-e07378475e61/dotline_wa_5.jpg",
+    "width": 886,
+    "height": 474,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa5"
+    ],
+    "projectLabelsInRoute": [
+      "Contemporary Luxury Villa"
+    ],
+    "sourceFilename": "dotline_wa_5.jpg",
+    "originalPath": "assets-originals/dotline_wa_5.jpg",
+    "optimization": {
+      "file": "dotline_wa_5.webp",
+      "master": "dotline_wa_5.jpg",
+      "width": 886,
+      "height": 474,
+      "originalBytes": 129732,
+      "outputBytes": 109198,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.997
+    }
+  },
+  {
+    "filename": "u_apartment.jpg",
+    "localPath": "/assets/u_apartment.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/3cddeae7-96be-46a7-990b-fd5873bfefaa/u_apartment.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uApartment"
+    ],
+    "projectLabelsInRoute": [
+      "Multi-Storey Apartment Block"
+    ],
+    "sourceFilename": "u_apartment.jpg",
+    "originalPath": "assets-originals/u_apartment.jpg",
+    "optimization": {
+      "file": "u_apartment.jpg",
+      "master": "u_apartment.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 111283,
+      "outputBytes": 111283,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "image_25.jpg",
+    "localPath": "/assets/image_25.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/c1da3d70-d732-4739-9ff1-f4c4dd845f9b/image_25.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pImg25"
+    ],
+    "projectLabelsInRoute": [
+      "Three-Storey Apartment Block"
+    ],
+    "sourceFilename": "image_25.jpg",
+    "originalPath": "assets-originals/image_25.jpg",
+    "optimization": {
+      "file": "image_25.jpg",
+      "master": "image_25.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 110938,
+      "outputBytes": 110938,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_wa_2.webp",
+    "localPath": "/assets/dotline_wa_2.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/5949ebdf-f3b7-4661-a892-0ee8413cc9d3/dotline_wa_2.jpg",
+    "width": 841,
+    "height": 841,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa2"
+    ],
+    "projectLabelsInRoute": [
+      "Three-Storey Residential Apartments"
+    ],
+    "sourceFilename": "dotline_wa_2.jpg",
+    "originalPath": "assets-originals/dotline_wa_2.jpg",
+    "optimization": {
+      "file": "dotline_wa_2.webp",
+      "master": "dotline_wa_2.jpg",
+      "width": 841,
+      "height": 841,
+      "originalBytes": 202234,
+      "outputBytes": 162328,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.753
+    }
+  },
+  {
+    "filename": "dotline_wa_4.webp",
+    "localPath": "/assets/dotline_wa_4.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/b4a9b95e-c342-4086-9746-c89261fd65af/dotline_wa_4.jpg",
+    "width": 811,
+    "height": 802,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa4"
+    ],
+    "projectLabelsInRoute": [
+      "Two-Storey Commercial Block"
+    ],
+    "sourceFilename": "dotline_wa_4.jpg",
+    "originalPath": "assets-originals/dotline_wa_4.jpg",
+    "optimization": {
+      "file": "dotline_wa_4.webp",
+      "master": "dotline_wa_4.jpg",
+      "width": 811,
+      "height": 802,
+      "originalBytes": 176740,
+      "outputBytes": 139974,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.855
+    }
+  },
+  {
+    "filename": "dotline_wa_8.webp",
+    "localPath": "/assets/dotline_wa_8.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/d6cc162b-d6bc-49b8-8614-45f96650bf1b/dotline_wa_8.jpg",
+    "width": 885,
+    "height": 879,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa8"
+    ],
+    "projectLabelsInRoute": [
+      "Retail & Shop-Front Construction"
+    ],
+    "sourceFilename": "dotline_wa_8.jpg",
+    "originalPath": "assets-originals/dotline_wa_8.jpg",
+    "optimization": {
+      "file": "dotline_wa_8.webp",
+      "master": "dotline_wa_8.jpg",
+      "width": 885,
+      "height": 879,
+      "originalBytes": 323039,
+      "outputBytes": 277740,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.94
+    }
+  },
+  {
+    "filename": "dotline_wa_9.webp",
+    "localPath": "/assets/dotline_wa_9.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/5d8eefa7-fb65-4857-a630-ddb2b2a18700/dotline_wa_9.jpg",
+    "width": 868,
+    "height": 880,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa9"
+    ],
+    "projectLabelsInRoute": [
+      "Small Commercial Outlet"
+    ],
+    "sourceFilename": "dotline_wa_9.jpg",
+    "originalPath": "assets-originals/dotline_wa_9.jpg",
+    "optimization": {
+      "file": "dotline_wa_9.webp",
+      "master": "dotline_wa_9.jpg",
+      "width": 868,
+      "height": 880,
+      "originalBytes": 227528,
+      "outputBytes": 186452,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.695
+    }
+  },
+  {
+    "filename": "image_13.jpg",
+    "localPath": "/assets/image_13.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/525046c6-eca9-4e75-af49-4548d32734e8/image_13.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pImg13"
+    ],
+    "projectLabelsInRoute": [
+      "Dotline Workshop & Steel Fabrication"
+    ],
+    "sourceFilename": "image_13.jpg",
+    "originalPath": "assets-originals/image_13.jpg",
+    "optimization": {
+      "file": "image_13.jpg",
+      "master": "image_13.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 107866,
+      "outputBytes": 107866,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_villa_modern.jpg",
+    "localPath": "/assets/u_villa_modern.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/652a50ba-6203-4ca5-9868-2a92a15ce398/u_villa_modern.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uVillaModern"
+    ],
+    "projectLabelsInRoute": [
+      "Modern Multi-Storey Residence"
+    ],
+    "sourceFilename": "u_villa_modern.jpg",
+    "originalPath": "assets-originals/u_villa_modern.jpg",
+    "optimization": {
+      "file": "u_villa_modern.jpg",
+      "master": "u_villa_modern.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 103224,
+      "outputBytes": 103224,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "project_3.jpg",
+    "localPath": "/assets/project_3.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/a389cc2a-3e66-4326-ba2b-752b379bc610/project_3.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pProj3"
+    ],
+    "projectLabelsInRoute": [
+      "Bungalow Renovation & Finishing"
+    ],
+    "sourceFilename": "project_3.jpg",
+    "originalPath": "assets-originals/project_3.jpg",
+    "optimization": {
+      "file": "project_3.jpg",
+      "master": "project_3.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 67508,
+      "outputBytes": 67508,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_bungalow.jpg",
+    "localPath": "/assets/u_bungalow.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/2875f87a-3fa1-4b91-a28b-073fb058b643/u_bungalow.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uBungalow"
+    ],
+    "projectLabelsInRoute": [
+      "Premium Bungalow Residence"
+    ],
+    "sourceFilename": "u_bungalow.jpg",
+    "originalPath": "assets-originals/u_bungalow.jpg",
+    "optimization": {
+      "file": "u_bungalow.jpg",
+      "master": "u_bungalow.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 118522,
+      "outputBytes": 118522,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_villa_brick.jpg",
+    "localPath": "/assets/u_villa_brick.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/23f2ce34-44f0-4e1d-9918-6015c61d292d/u_villa_brick.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uVillaBrick"
+    ],
+    "projectLabelsInRoute": [
+      "Contemporary Brick Villa"
+    ],
+    "sourceFilename": "u_villa_brick.jpg",
+    "originalPath": "assets-originals/u_villa_brick.jpg",
+    "optimization": {
+      "file": "u_villa_brick.jpg",
+      "master": "u_villa_brick.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 103987,
+      "outputBytes": 103987,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_bungalow2.jpg",
+    "localPath": "/assets/u_bungalow2.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/9807ada7-e815-4ea2-bdfc-3358ad02a7fe/u_bungalow2.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uBungalow2"
+    ],
+    "projectLabelsInRoute": [
+      "Family Bungalow Build"
+    ],
+    "sourceFilename": "u_bungalow2.jpg",
+    "originalPath": "assets-originals/u_bungalow2.jpg",
+    "optimization": {
+      "file": "u_bungalow2.jpg",
+      "master": "u_bungalow2.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 79226,
+      "outputBytes": 79226,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_wa_1.webp",
+    "localPath": "/assets/dotline_wa_1.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/35a65d45-9c36-4bd7-b50f-75da906fc09d/dotline_wa_1.jpg",
+    "width": 844,
+    "height": 844,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa1"
+    ],
+    "projectLabelsInRoute": [
+      "Modern Family Residence"
+    ],
+    "sourceFilename": "dotline_wa_1.jpg",
+    "originalPath": "assets-originals/dotline_wa_1.jpg",
+    "optimization": {
+      "file": "dotline_wa_1.webp",
+      "master": "dotline_wa_1.jpg",
+      "width": 844,
+      "height": 844,
+      "originalBytes": 219050,
+      "outputBytes": 185236,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.792
+    }
+  },
+  {
+    "filename": "dotline_silo2.jpg",
+    "localPath": "/assets/dotline_silo2.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/0ee9ad60-2a00-4d4c-90a8-9377b0af618e/dotline_silo2.jpg",
+    "width": 1280,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "silo2"
+    ],
+    "projectLabelsInRoute": [
+      "Silo Tower Construction Works"
+    ],
+    "sourceFilename": "dotline_silo2.jpg",
+    "originalPath": "assets-originals/dotline_silo2.jpg",
+    "optimization": {
+      "file": "dotline_silo2.jpg",
+      "master": "dotline_silo2.jpg",
+      "width": 1280,
+      "height": 1024,
+      "originalBytes": 300197,
+      "outputBytes": 300197,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_silos.jpg",
+    "localPath": "/assets/u_silos.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/f11ef59c-4cae-47b7-ab61-d6f1c473ac70/u_silos.jpg",
+    "width": 1024,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uSilos"
+    ],
+    "projectLabelsInRoute": [
+      "Grain Silos Complex"
+    ],
+    "sourceFilename": "u_silos.jpg",
+    "originalPath": "assets-originals/u_silos.jpg",
+    "optimization": {
+      "file": "u_silos.jpg",
+      "master": "u_silos.jpg",
+      "width": 1024,
+      "height": 1024,
+      "originalBytes": 74437,
+      "outputBytes": 74437,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_silo1.jpg",
+    "localPath": "/assets/dotline_silo1.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/e48ce644-d765-4055-aed2-8a28447aa0e8/dotline_silo1.jpg",
+    "width": 1280,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "silo1"
+    ],
+    "projectLabelsInRoute": [
+      "Concrete Grain Silo Cluster"
+    ],
+    "sourceFilename": "dotline_silo1.jpg",
+    "originalPath": "assets-originals/dotline_silo1.jpg",
+    "optimization": {
+      "file": "dotline_silo1.jpg",
+      "master": "dotline_silo1.jpg",
+      "width": 1280,
+      "height": 1024,
+      "originalBytes": 218234,
+      "outputBytes": 218234,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "u_industrial.jpg",
+    "localPath": "/assets/u_industrial.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/2ea25529-ee3e-4cdd-ac46-5cee1ae75ea8/u_industrial.jpg",
+    "width": 960,
+    "height": 540,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "uIndustrial"
+    ],
+    "projectLabelsInRoute": [
+      "Grain Handling Logistics Yard"
+    ],
+    "sourceFilename": "u_industrial.jpg",
+    "originalPath": "assets-originals/u_industrial.jpg",
+    "optimization": {
+      "file": "u_industrial.jpg",
+      "master": "u_industrial.jpg",
+      "width": 960,
+      "height": 540,
+      "originalBytes": 69649,
+      "outputBytes": 69649,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_silo3.jpg",
+    "localPath": "/assets/dotline_silo3.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/99b062c7-a4b6-48cb-a050-224bf0457950/dotline_silo3.jpg",
+    "width": 1280,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "silo3"
+    ],
+    "projectLabelsInRoute": [
+      "Industrial Silo & Conveyor Complex"
+    ],
+    "sourceFilename": "dotline_silo3.jpg",
+    "originalPath": "assets-originals/dotline_silo3.jpg",
+    "optimization": {
+      "file": "dotline_silo3.jpg",
+      "master": "dotline_silo3.jpg",
+      "width": 1280,
+      "height": 1024,
+      "originalBytes": 130640,
+      "outputBytes": 130640,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "project_6.jpg",
+    "localPath": "/assets/project_6.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/5df7d63b-c9d0-46f0-851d-9eb7760db619/project_6.jpg",
+    "width": 1080,
+    "height": 1080,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pProj6"
+    ],
+    "projectLabelsInRoute": [
+      "CNG Compressor Station"
+    ],
+    "sourceFilename": "project_6.jpg",
+    "originalPath": "assets-originals/project_6.jpg",
+    "optimization": {
+      "file": "project_6.jpg",
+      "master": "project_6.jpg",
+      "width": 1080,
+      "height": 1080,
+      "originalBytes": 107629,
+      "outputBytes": 107629,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_wa_6.webp",
+    "localPath": "/assets/dotline_wa_6.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/b2a1a58b-bb04-4bc8-8b7f-beed5c3a7dde/dotline_wa_6.jpg",
+    "width": 886,
+    "height": 868,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa6"
+    ],
+    "projectLabelsInRoute": [
+      "Foundation Excavation & Substructure"
+    ],
+    "sourceFilename": "dotline_wa_6.jpg",
+    "originalPath": "assets-originals/dotline_wa_6.jpg",
+    "optimization": {
+      "file": "dotline_wa_6.webp",
+      "master": "dotline_wa_6.jpg",
+      "width": 886,
+      "height": 868,
+      "originalBytes": 402387,
+      "outputBytes": 347862,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 1.099
+    }
+  },
+  {
+    "filename": "image_9.jpg",
+    "localPath": "/assets/image_9.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/4da6dbca-5a43-43a5-b9b8-116394c46132/image_9.jpg",
+    "width": 1080,
+    "height": 1080,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pImg9"
+    ],
+    "projectLabelsInRoute": [
+      "CNG Compressor & Pipework Yard"
+    ],
+    "sourceFilename": "image_9.jpg",
+    "originalPath": "assets-originals/image_9.jpg",
+    "optimization": {
+      "file": "image_9.jpg",
+      "master": "image_9.jpg",
+      "width": 1080,
+      "height": 1080,
+      "originalBytes": 137822,
+      "outputBytes": 137822,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_wa0.webp",
+    "localPath": "/assets/dotline_wa0.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/7eb1baa1-0294-4360-92b7-4ef304203585/dotline_wa0.jpg",
+    "width": 880,
+    "height": 879,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa0"
+    ],
+    "projectLabelsInRoute": [
+      "Reinforced Slab & Column Works"
+    ],
+    "sourceFilename": "dotline_wa0.jpg",
+    "originalPath": "assets-originals/dotline_wa0.jpg",
+    "optimization": {
+      "file": "dotline_wa0.webp",
+      "master": "dotline_wa0.jpg",
+      "width": 880,
+      "height": 879,
+      "originalBytes": 394907,
+      "outputBytes": 352698,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.927
+    }
+  },
+  {
+    "filename": "dotline_wa_7.webp",
+    "localPath": "/assets/dotline_wa_7.webp",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/025347d4-eaea-4fa7-94c4-0778df74865e/dotline_wa_7.jpg",
+    "width": 844,
+    "height": 879,
+    "status": "Local optimized image",
+    "sourceSymbols": [
+      "wa7"
+    ],
+    "projectLabelsInRoute": [
+      "Swimming Pool & Hardscape Works"
+    ],
+    "sourceFilename": "dotline_wa_7.jpg",
+    "originalPath": "assets-originals/dotline_wa_7.jpg",
+    "optimization": {
+      "file": "dotline_wa_7.webp",
+      "master": "dotline_wa_7.jpg",
+      "width": 844,
+      "height": 879,
+      "originalBytes": 219583,
+      "outputBytes": 186322,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": 0.746
+    }
+  },
+  {
+    "filename": "image_15.jpg",
+    "localPath": "/assets/image_15.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/d42cf681-72ec-43c6-8d25-1de38f8a50c0/image_15.jpg",
+    "width": 900,
+    "height": 922,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pImg15"
+    ],
+    "projectLabelsInRoute": [
+      "Custom Pergola & Outdoor Carpentry"
+    ],
+    "sourceFilename": "image_15.jpg",
+    "originalPath": "assets-originals/image_15.jpg",
+    "optimization": {
+      "file": "image_15.jpg",
+      "master": "image_15.jpg",
+      "width": 900,
+      "height": 922,
+      "originalBytes": 76118,
+      "outputBytes": 76118,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "image_14.jpg",
+    "localPath": "/assets/image_14.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/a94ded81-04b7-459c-8ece-59879e7d3c83/image_14.jpg",
+    "width": 900,
+    "height": 900,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "pImg14"
+    ],
+    "projectLabelsInRoute": [
+      "Bespoke Hardwood Gate & Joinery"
+    ],
+    "sourceFilename": "image_14.jpg",
+    "originalPath": "assets-originals/image_14.jpg",
+    "optimization": {
+      "file": "image_14.jpg",
+      "master": "image_14.jpg",
+      "width": 900,
+      "height": 900,
+      "originalBytes": 123238,
+      "outputBytes": 123238,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_int1.jpg",
+    "localPath": "/assets/dotline_int1.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/16b898de-f2b4-47cd-91ee-ad9c3fb4e8d4/dotline_int1.jpg",
+    "width": 1280,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "int1"
+    ],
+    "projectLabelsInRoute": [
+      "Open-Plan Villa Interior"
+    ],
+    "sourceFilename": "dotline_int1.jpg",
+    "originalPath": "assets-originals/dotline_int1.jpg",
+    "optimization": {
+      "file": "dotline_int1.jpg",
+      "master": "dotline_int1.jpg",
+      "width": 1280,
+      "height": 1024,
+      "originalBytes": 157914,
+      "outputBytes": 157914,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "dotline_int2.jpg",
+    "localPath": "/assets/dotline_int2.jpg",
+    "source": "https://id-preview--24372341-dc77-4883-a920-ac68f50b21ae.lovable.app/__l5e/assets-v1/515ca9a8-1be7-423d-bd2b-a74c999bb086/dotline_int2.jpg",
+    "width": 1280,
+    "height": 1024,
+    "status": "Local original-format image",
+    "sourceSymbols": [
+      "int2"
+    ],
+    "projectLabelsInRoute": [
+      "Master Bedroom & Walk-in Wardrobes"
+    ],
+    "sourceFilename": "dotline_int2.jpg",
+    "originalPath": "assets-originals/dotline_int2.jpg",
+    "optimization": {
+      "file": "dotline_int2.jpg",
+      "master": "dotline_int2.jpg",
+      "width": 1280,
+      "height": 1024,
+      "originalBytes": 140296,
+      "outputBytes": 140296,
+      "sourceFormat": "JPEG",
+      "meanPixelDifferenceAt256": null
+    }
+  },
+  {
+    "filename": "hero-construction.jpg",
+    "source": "@/assets/hero-construction.jpg",
+    "status": "Unavailable; unused import in supplied route",
+    "localPath": null
+  }
+]

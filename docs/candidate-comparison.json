@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "image_13.jpg",
+    "olderSize": [
+      1024,
+      1024
+    ],
+    "previewSize": [
+      1024,
+      1024
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "image_14.jpg",
+    "olderSize": [
+      900,
+      900
+    ],
+    "previewSize": [
+      900,
+      900
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "image_15.jpg",
+    "olderSize": [
+      900,
+      922
+    ],
+    "previewSize": [
+      900,
+      922
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "image_25.jpg",
+    "olderSize": [
+      1024,
+      1024
+    ],
+    "previewSize": [
+      1024,
+      1024
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "image_9.jpg",
+    "olderSize": [
+      1080,
+      1080
+    ],
+    "previewSize": [
+      1080,
+      1080
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "logo.jpg",
+    "olderSize": [
+      720,
+      720
+    ],
+    "previewSize": [
+      720,
+      720
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "project_3.jpg",
+    "olderSize": [
+      1024,
+      1024
+    ],
+    "previewSize": [
+      1024,
+      1024
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "project_4.jpg",
+    "olderSize": [
+      1024,
+      1024
+    ],
+    "previewSize": [
+      1024,
+      1024
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  },
+  {
+    "filename": "project_6.jpg",
+    "olderSize": [
+      1080,
+      1080
+    ],
+    "previewSize": [
+      1080,
+      1080
+    ],
+    "meanPixelDifferenceAt256": 0.0
+  }
+]
